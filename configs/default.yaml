@@ -1,0 +1,40 @@
+seed: 42
+device: mps
+
+data:
+  isic:
+    root: data/isic
+    image_size: 256
+    val_split: 0.1
+    test_split: 0.1
+  drive:
+    root: data/drive
+    image_size: 512   # vessels are thin — keep resolution
+  kvasir:
+    root: data/kvasir
+    image_size: 256
+
+train:
+  unet:
+    batch_size: 16
+    lr: 1.0e-3
+    weight_decay: 1.0e-4
+    epochs: 80
+    loss: dice_bce       # 0.5 * Dice + 0.5 * BCE
+    early_stop_patience: 12
+  sam2:
+    batch_size: 4
+    lr: 2.0e-4
+    weight_decay: 1.0e-4
+    epochs: 30
+    lora_rank: 8
+    lora_alpha: 16
+    lora_dropout: 0.05
+    freeze_image_encoder: false   # we LoRA-tune it
+    prompt: bbox                  # bbox | point | both
+
+eval:
+  metrics: [dice, iou, hausdorff95, sensitivity, specificity]
+  bins:
+    lesion_size: [small, medium, large]    # < 5%, 5–15%, >15% of image area
+    contrast: [low, medium, high]
