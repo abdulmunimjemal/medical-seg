@@ -1,0 +1,32 @@
+[
+  {
+    "name": "cju34sh43d8zm08019xbwhc0o",
+    "tier": "hard",
+    "unet_dice": 1.5192950468673205e-10
+  },
+  {
+    "name": "cju30j1rgadut0801vuyrsnt8",
+    "tier": "hard",
+    "unet_dice": 1.7752529732335783e-10
+  },
+  {
+    "name": "cju846ec0kj7z08012o10klrb",
+    "tier": "hard",
+    "unet_dice": 1.8047283880518445e-10
+  },
+  {
+    "name": "cju45n0oxn5vu08500yfrt9jn",
+    "tier": "easy",
+    "unet_dice": 0.9655494351633321
+  },
+  {
+    "name": "cju8c3xs7sauj0801ieyzezr5",
+    "tier": "easy",
+    "unet_dice": 0.9496363278966135
+  },
+  {
+    "name": "cju326h4v1gxw08352px40p7r",
+    "tier": "easy",
+    "unet_dice": 0.9352227693062274
+  }
+]
